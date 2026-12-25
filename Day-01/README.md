@@ -98,4 +98,6 @@ It also reinforced the importance of distinguishing a potential risk from a conf
 **Topic:** Governance, Risk, and Compliance (GRC) – Day 01  
 **Focus:** Access control, least privilege, risk assessment, and recommended controls
 
+![Project Screenshot](GRC-DAY-01.jpeg)
+
 > This is an educational case analysis based on the scenario provided for Day 1 GRC learning. The employee names and role allocations are illustrative. No real customer data or employee records are included.
